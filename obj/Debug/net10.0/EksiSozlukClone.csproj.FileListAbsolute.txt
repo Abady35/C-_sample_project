@@ -60,3 +60,4 @@ C:\Users\abadi\Desktop\c# test\sample_project_2\obj\Debug\net10.0\refint\Avaloni
 C:\Users\abadi\Desktop\c# test\sample_project_2\obj\Debug\net10.0\EksiSozl.0910FF1F.Up2Date
 C:\Users\abadi\Desktop\c# test\sample_project_2\obj\Debug\net10.0\EksiSozlukClone.genruntimeconfig.cache
 C:\Users\abadi\Desktop\c# test\sample_project_2\obj\Debug\net10.0\ref\EksiSozlukClone.dll
+C:\Users\abadi\Desktop\c# test\sample_project_2\obj\Debug\net10.0\EksiSozlukClone.sourcelink.json

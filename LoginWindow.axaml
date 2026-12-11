@@ -1,0 +1,22 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="EksiSozlukClone.LoginWindow"
+        Title="ekşi klon - Giriş"
+        Width="360" Height="300"
+        WindowStartupLocation="CenterScreen"
+        CanResize="False"
+        Background="#1E1E1E">
+
+    <StackPanel Margin="25" Spacing="12" VerticalAlignment="Center">
+        <TextBlock Text="ekşi klon" FontSize="24" FontWeight="Bold" Foreground="#81C14B" HorizontalAlignment="Center" Margin="0,0,0,5"/>
+
+        <TextBox x:Name="UsernameBox" Watermark="Kullanıcı adı" Background="#252526" Foreground="White"/>
+        <TextBox x:Name="PasswordBox" Watermark="Şifre" PasswordChar="*" Background="#252526" Foreground="White"/>
+
+        <TextBlock x:Name="ErrorText" Foreground="#FF6B6B" FontSize="12" IsVisible="False" TextWrapping="Wrap"/>
+
+        <Button Content="Giriş Yap" Click="OnLoginClick" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" Background="#81C14B" Foreground="#1E1E1E" FontWeight="Bold" Padding="0,8"/>
+
+        <TextBlock Text="İpucu: Admin için 'admin / 1234', normal kullanıcı için herhangi bir ad ve şifre." Foreground="#888" FontSize="11" TextWrapping="Wrap" HorizontalAlignment="Center"/>
+    </StackPanel>
+</Window>

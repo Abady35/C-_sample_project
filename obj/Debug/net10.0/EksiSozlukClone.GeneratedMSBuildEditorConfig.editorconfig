@@ -27,5 +27,8 @@ build_property.EnableCodeStyleSeverity =
 [C:/Users/abadi/Desktop/c\# test/sample_project_2/App.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
+[C:/Users/abadi/Desktop/c\# test/sample_project_2/LoginWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
 [C:/Users/abadi/Desktop/c\# test/sample_project_2/MainWindow.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml

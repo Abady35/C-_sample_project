@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EksiSozlukClone")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d2449537fa3b601b4858372262f70fe3de02339a")]
 [assembly: System.Reflection.AssemblyProductAttribute("EksiSozlukClone")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EksiSozlukClone")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

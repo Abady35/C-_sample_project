@@ -62,9 +62,9 @@ public class MainViewModel : INotifyPropertyChanged
         }
     }
 
-    public MainViewModel()
+    public MainViewModel(User? initialUser = null)
     {
-        _currentUser = _adminUser;
+        _currentUser = initialUser ?? _adminUser;
         SeedData();
     }
 

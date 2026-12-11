@@ -7,11 +7,14 @@ namespace EksiSozlukClone;
 
 public partial class MainWindow : Window
 {
-    private readonly MainViewModel _viewModel = new();
+    private readonly MainViewModel _viewModel;
 
-    public MainWindow()
+    public MainWindow() : this(new User("sozluk_admin", UserRole.Admin)) { }
+
+    public MainWindow(User currentUser)
     {
         InitializeComponent();
+        _viewModel = new MainViewModel(currentUser);
         DataContext = _viewModel;
     }
 
